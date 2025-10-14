@@ -1,0 +1,16 @@
+NN127.0.0.1	localhost
+::1		localhost ip6-localhost ip6-loopback
+ff02::1		ip6-allnodes
+ff02::2		ip6-allrouters
+
+127.0.1.1		raspberrypi
+
+::1			www.facebook.com
+::1			facebook.com
+::1			www.youtube.com
+::1			youtube.com
+::1			web.whatsapp.com
+::1			www.google.com
+::1			google.com
+::1			www.duckduckgo.com
+::1			duckduckgo.com

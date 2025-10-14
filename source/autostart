@@ -1,0 +1,12 @@
+@lxpanel --profile LXDE-pi
+@pcmanfm --desktop --profile LXDE-pi
+@xscreensaver -no-splash
+chromium-browser -kiosk https://ngcoreplatform.azurewebsites.net/
+sudo apt install ntpdate
+​sudo /etc/init.d/ntp stop
+sudo service ntp stop
+sudo ntpdate -q 0.us.pool.ntp.org
+sudo ntpdate 0.us.pool.ntp.org
+​sudo /etc/init.d/ntp start
+sudo service ntp start
+matchbox-keyboard
